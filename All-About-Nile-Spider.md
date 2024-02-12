@@ -1,5 +1,5 @@
 # MVC Architecture Of the Software
-![]([url=https://ibb.co/RHrQqmF][img]https://i.ibb.co/0J4YxS7/Nile-Spider-Architecture.jpg[/img][/url])
+![](https://i.ibb.co/fCGd3P4/Untitled-2.png)
 
 ## Description:
 View contains graphical user interface of the software that provides user interaction components such url bar, query field, buttons, listview of data.
