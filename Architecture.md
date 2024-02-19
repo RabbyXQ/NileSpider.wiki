@@ -1,5 +1,5 @@
 # MVC Architecture Of the Software
-![](https://i.ibb.co/fCGd3P4/Untitled-2.png)
+![](https://i.ibb.co/7y4GVN4/u2.png)
 
 ## Description:
 View contains graphical user interface of the software that provides user interaction components such url bar, query field, buttons, listview of data.
