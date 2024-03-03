@@ -13,10 +13,18 @@ Depth Controller: Controls how depth the crawler will go on to a website.
 
 Model contains the components are Text Crawler, Media Crawler, File Crawler, Interesting File Crawler those are directly depend upon the data source is target website.
 Text Crawler:  Looks for the url that contains query text.
+***
+
 Media Crawler:  Looks for the url that contains images, audio, video.
+***
+
 File Crawler:  Looks for the file url with any valid format that contains query text.
+***
+
 Interesting File Crawler:  Looks for the url that contains any kinds of credentials or configuration files.
-Http Connector an unavoidable, crucial Module that connects the application with a data source or website.
+***
+
+Http Connector: An unavoidable, crucial Module that connects the application with a data source or website.
 
 
 
